@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoCalendar")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+3d07fd6cc992cb374eb4b41fd3801ffe1ca5e91c")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoCalendar")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoCalendar")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

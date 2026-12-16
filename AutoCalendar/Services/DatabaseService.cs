@@ -1,6 +1,7 @@
 using System.Linq.Expressions;
 using SQLite;
 using AutoCalendar.Models;
+using AutoCalendar.Configuration;
 
 namespace AutoCalendar.Services;
 
@@ -11,12 +12,10 @@ public class DatabaseService : IDatabaseService
 
     public DatabaseService()
     {
-        string dbPath = Path.Combine(
-            FileSystem.AppDataDirectory,
-            "AppDatabase.db3"
+        _database = new SQLiteAsyncConnection(
+            Constants.DatabasePath,
+            Constants.Flags
         );
-
-        _database = new SQLiteAsyncConnection(dbPath);
 
         _initialization = new Lazy<Task>(
             CreateTablesAsync
